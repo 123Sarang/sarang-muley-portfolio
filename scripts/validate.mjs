@@ -16,9 +16,10 @@ for (const reference of localReferences) {
     }
     continue;
   }
-  const relativePath = reference.startsWith('/')
-    ? path.join(root, 'public', reference.slice(1))
-    : path.join(path.dirname(htmlPath), reference);
+  const assetPath = reference.split(/[?#]/, 1)[0];
+  const relativePath = assetPath.startsWith('/')
+    ? path.join(root, 'public', assetPath.slice(1))
+    : path.join(path.dirname(htmlPath), assetPath);
   try {
     await access(relativePath);
   } catch {
