@@ -51,3 +51,22 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr 1fr;gap:24px;padding-top:74px}.hero h1{font-size:clamp(54px,7vw,74px)}.core-node.portrait-node{width:clamp(220px,29vw,280px);height:clamp(220px,29vw,280px)}}
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:6px;min-height:auto;padding-top:70px;padding-bottom:92px}.hero-copy{max-width:100%}.hero-art{justify-self:center;width:min(78vw,420px);margin-top:14px}.core-node.portrait-node{width:clamp(190px,42vw,250px);height:clamp(190px,42vw,250px)}.portrait-caption{bottom:24px;font-size:10px}.hero h1{font-size:clamp(54px,9vw,76px)}.hero-intro{font-size:17px}.hero-location{font-size:11px}}
 @media(max-width:680px){.section-wrap{width:calc(100% - 36px)}.hero h1{font-size:clamp(48px,12vw,68px)}.hero-intro{font-size:16px}.hero-actions{align-items:flex-start;gap:14px}.hero-actions .button{width:100%;justify-content:space-between}.hero-actions .text-link{padding:10px 0}.hero-location{font-size:10px}.core-node.portrait-node{width:190px;height:190px}.portrait-caption{bottom:20px;font-size:9px}.section-kicker{font-size:9px}.section-lede,.intro-content p,.timeline-card>p,.project-card>p,.contact-lede{font-size:14px}.company,.education-school{font-size:12px}.skill-chips span,.project-tags span{font-size:10px}.education-detail,.cert-note p,.capability-row p,.recognition-card p:last-child,.review-card>p{font-size:13px}.capability-row h3{font-size:15px}.text-link,.button{font-size:13px}.review-actions a{font-size:10px}}@media(max-width:960px){.hero{grid-template-columns:1fr;min-height:auto;gap:12px;padding-top:74px;padding-bottom:90px}.hero-copy{max-width:100%}.hero-art{justify-self:center;width:min(78vw,520px);margin-top:12px}.core-node.portrait-node{width:clamp(230px,36vw,300px);height:clamp(230px,36vw,300px)}.hero-intro{max-width:760px}}
+/* Final viewport, portrait clipping, and readability overrides */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+:root{--wrap:1600px}
+.section-wrap,.hero.section-wrap{width:min(calc(100% - 48px),1600px);max-width:1600px;margin-left:auto;margin-right:auto}
+.hero{width:min(calc(100% - 48px),1600px);max-width:1600px;overflow:clip;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.hero-copy,.hero-art{min-width:0}
+.hero-art{width:min(100%,680px)}
+.core-node.portrait-node{width:clamp(280px,30vw,390px);height:clamp(280px,30vw,390px);overflow:hidden;border-radius:50%;isolation:isolate}
+.portrait-node img{display:block;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:55% 30%;border-radius:50%}
+.hero-intro{font-size:clamp(17px,1.25vw,20px);line-height:1.75;color:rgba(250,249,245,.94)}
+.hero-location{font-size:12px;color:rgba(250,249,245,.82)}
+.section-kicker,.timeline-date,.work-tag,.project-kind,.education-level,.education-year,.visual-caption,.contact-bottom,.recognition-year{font-size:11px}
+.primary-nav{font-size:14px;color:rgba(250,249,245,.92)}
+.text-link{font-size:14px;color:rgba(250,249,245,.96)}
+.timeline-card>p,.project-card>p,.education-detail,.cert-note p,.capability-row p,.recognition-card p:last-child,.review-card>p,.contact-lede{font-size:15px}
+.company,.education-school,.section-lede{font-size:14px;color:#4f5c62}
+.note-signature,.review-source small,.review-actions a,.review-note{font-size:11px;color:#55625f}
+.skill-chips span,.project-tags span{font-size:11px;color:#48575d}
+.capability-row p{color:rgba(250,249,245,.8)}
