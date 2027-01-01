@@ -48,4 +48,6 @@ html,body{overflow-x:clip}
 .review-note{margin:24px 0 0;color:#7d8783;font-size:10px}
 :root{--wrap:1280px}
 @media(min-width:900px){.hero{grid-template-columns:1.08fr .92fr;max-width:1280px}.hero-art{width:540px}.core-node{width:220px;height:220px}.portrait-caption{bottom:30px;font-size:10px}}
+@media(min-width:681px){.core-node{width:220px;height:220px}.hero-art{width:min(100%,540px)}}
+@media(max-width:680px){.core-node{width:118px;height:118px}.hero-art{width:min(86vw,350px)}}
 @media(max-width:680px){.reviews-section{padding:78px 0}.review-grid{grid-template-columns:1fr}.review-card>p{min-height:0}}
