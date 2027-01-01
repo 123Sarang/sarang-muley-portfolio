@@ -32,7 +32,9 @@ body { overflow-x: clip; background: #faf9f5; }
 .review-actions a { display: inline-flex; gap: .5rem; align-items: center; padding: .7rem .9rem; background: #173a2d; color: #fff; font-size: .9rem; font-weight: 700; border-radius: .2rem; }
 .review-actions a:hover { background: #275b45; }
 .review-note { margin: 1.5rem 0 0; color: #43535a; font-size: .9rem; line-height: 1.6; }
+.capabilities-section .cert-note p { color: #dce5df; }
 .contact-section { background: #e5ebe3; color: #152231; }
+.contact-section .eyebrow { color: #3e6652; }
 .contact-main h2 { overflow-wrap: anywhere; }
 .contact-bottom { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-items: center; color: #4d6057; line-height: 1.6; }
 .contact-bottom > * { min-width: 0; }
