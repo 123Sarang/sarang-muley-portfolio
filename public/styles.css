@@ -26,3 +26,9 @@
 html,body{overflow-x:clip}
 @media(max-width:800px){.site-header{padding:0 19px}.brand{white-space:nowrap}.primary-nav{gap:14px;font-size:12px}.primary-nav .nav-contact{padding-left:12px}}
 @media(max-width:800px){.menu-toggle{display:flex;flex-direction:column;justify-content:center;gap:6px;width:42px;height:42px;padding:10px;border:1px solid var(--line-light);background:transparent;color:var(--paper-light)}.menu-toggle span{width:18px;height:1px;background:currentColor;transition:transform .2s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}.primary-nav{position:absolute;left:0;right:0;top:100%;display:none;align-items:stretch;gap:0;padding:12px 20px 20px;background:var(--night);border-bottom:1px solid var(--line-light)}.primary-nav.is-open{display:flex;flex-direction:column}.primary-nav a{padding:12px 0}.primary-nav .nav-contact{border-left:0;border-top:1px solid var(--line-light);padding-left:0}}
+/* Profile portrait inside the hero artwork */
+.portrait-node{overflow:hidden;padding:0;background:#172536}
+.portrait-node img{width:100%;height:100%;object-fit:cover;object-position:55% 32%;filter:saturate(.82) contrast(.98)}
+.portrait-node:after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(185,232,212,.55),inset 0 -38px 42px rgba(16,26,39,.52);pointer-events:none}
+.portrait-caption{position:absolute;z-index:3;left:0;right:0;bottom:20px;color:#eaf7f1;font:9px var(--mono);letter-spacing:.12em;text-align:center;text-transform:uppercase}
+@media(max-width:680px){.portrait-node{width:118px;height:118px}.portrait-caption{bottom:13px;font-size:7px}}
