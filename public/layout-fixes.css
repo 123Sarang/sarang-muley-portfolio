@@ -1,6 +1,6 @@
 /* Layout safeguards and high-contrast review cards. */
 html { overflow-x: clip; }
-body { overflow-x: clip; background: #faf9f5; }
+body, body:has(.hero) { overflow-x: clip; background: #faf9f5; }
 .hero { isolation: isolate; overflow: visible; }
 .hero::before { inset: 0 calc(50% - 50vw); z-index: -1; }
 .hero-copy, .hero-art, .section-wrap, .contact-wrap, .review-card { min-width: 0; }
@@ -32,9 +32,21 @@ body { overflow-x: clip; background: #faf9f5; }
 .review-actions a { display: inline-flex; gap: .5rem; align-items: center; padding: .7rem .9rem; background: #173a2d; color: #fff; font-size: .9rem; font-weight: 700; border-radius: .2rem; }
 .review-actions a:hover { background: #275b45; }
 .review-note { margin: 1.5rem 0 0; color: #43535a; font-size: .9rem; line-height: 1.6; }
+/* Keep secondary labels and accents legible against their section backgrounds. */
+.intro-band .serif-accent, .experience-section .serif-accent,
+.work-section .serif-accent, .education-section .serif-accent { color: #3e6b59; }
+.orbit-label, .scroll-cue { color: rgba(250, 249, 245, .7); }
+.work-tag { color: #79513c; }
+.project-index, .project-kind, .work-footnote, .work-footnote span,
+.education-year, .education-level { color: #485c52; }
+.education-result strong { color: #396e56; }
+.monogram-bba { color: #78503d; }
+.learning-note p { color: #46594e; }
+.recognition-card .section-kicker, .recognition-year { color: #78533e; }
 .capabilities-section .cert-note p { color: #dce5df; }
 .contact-section { background: #e5ebe3; color: #152231; }
 .contact-section .eyebrow { color: #3e6652; }
+.contact-main h2 em { color: #396b51; }
 .contact-main h2 { overflow-wrap: anywhere; }
 .contact-bottom { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-items: center; color: #4d6057; line-height: 1.6; }
 .contact-bottom > * { min-width: 0; }
